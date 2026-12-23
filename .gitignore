@@ -12,25 +12,16 @@ fable.out
 dotnet-temp
 .fable-build/
 
-# Douyin mini game bundle output (game.json / project.config.json are tracked)
-FabPlay.DouyinApp/minigame/game.js
-
-# WeChat mini game bundle output (game.json / project.config.json are tracked)
-FabPlay.WeChatApp/minigame/game.js
-
 # IDE
 .vscode/
 .idea/
+.pai/
 *.swp
 *.swo
 
 # OS
 .DS_Store
 Thumbs.db
-
-# Godot
-.godot/
-*.uid
 
 # Node
 node_modules/
