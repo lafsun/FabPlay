@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>true</IsPackable>
+    <PackageId>FabPlay.Elmish.Game</PackageId>
+    <Description>FabPlay game loop on top of Fable.Elmish.Canvas2D: fixed-logical-resolution letterbox transform, per-frame input snapshot (keyboard/pointer with transient Pressed/Released auto-reset), Step/Update separation, and diff rendering wiring.</Description>
+    <Version>0.1.0</Version>
+    <PackageTags>fable;fsharp;elmish;canvas;game;fabplay</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Game.fs" />
+    <Compile Include="Camera.fs" />
+    <Compile Include="CameraFx.fs" />
+    <Compile Include="Scene.fs" />
+    <Compile Include="Pool.fs" />
+    <Compile Include="Particles.fs" />
+    <Compile Include="Collision.fs" />
+    <Compile Include="Projectile.fs" />
+    <Compile Include="Stats.fs" />
+    <Compile Include="Culling.fs" />
+    <Compile Include="Motion.fs" />
+    <Compile Include="Hud.fs" />
+    <Compile Include="SpriteAnimator.fs" />
+    <Compile Include="Cooldown.fs" />
+    <Compile Include="Waves.fs" />
+    <Compile Include="AudioBus.fs" />
+    <Compile Include="Spawner.fs" />
+    <Compile Include="Achievements.fs" />
+    <Compile Include="Inventory.fs" />
+    <Compile Include="LootTable.fs" />
+    <Compile Include="Save.fs" />
+  </ItemGroup>
+
+  <!-- Fable 编译时读取的是 fable/ 目录下的 F# 源码，而非 DLL，故必须随包一起发布 -->
+  <ItemGroup>
+    <Content Include="*.fsproj; *.fs" PackagePath="fable\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Fable.Elmish.Canvas2D\Fable.Elmish.Canvas2D.fsproj" />
+    <ProjectReference Include="..\FabPlay.Core\FabPlay.Core.fsproj" />
+  </ItemGroup>
+
+  <!-- Fable 不递归解析 ProjectReference / PackageReference 的传递依赖，
+       故核心包用到的 Fable 包需在此重复声明 -->
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="5.0.0" />
+    <PackageReference Include="Fable.Browser.Dom" Version="2.0.0" />
+    <PackageReference Include="Fable.Elmish" Version="5.0.2" />
+  </ItemGroup>
+
+</Project>

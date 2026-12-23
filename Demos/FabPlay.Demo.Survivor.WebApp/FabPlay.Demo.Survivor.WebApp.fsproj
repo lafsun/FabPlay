@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <!-- Fable 编译：不生成真正的可执行文件，Fable 接管 -->
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="PlatformStorage.fs" />
+    <Compile Include="WebAudio.fs" />
+    <Compile Include="App.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FabPlay.Demo.Survivor.Shared\FabPlay.Demo.Survivor.Shared.fsproj" />
+    <ProjectReference Include="..\FabPlay.Demo.Survivor.Game\FabPlay.Demo.Survivor.Game.fsproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="5.0.0" />
+    <PackageReference Include="Fable.Elmish" Version="5.0.2" />
+  </ItemGroup>
+
+</Project>

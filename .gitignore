@@ -1,0 +1,54 @@
+# Build outputs
+bin/
+obj/
+dist/
+nupkgs/
+
+# Fable generated (per-project .fs.js will be ignored at root)
+*.fs.js
+fable_modules/
+fable.err
+fable.out
+dotnet-temp
+.fable-build/
+
+# Douyin mini game bundle output (game.json / project.config.json are tracked)
+FabPlay.DouyinApp/minigame/game.js
+
+# WeChat mini game bundle output (game.json / project.config.json are tracked)
+FabPlay.WeChatApp/minigame/game.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Godot
+.godot/
+*.uid
+
+# Node
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Vite
+vite-err.log
+vite-out.log
+
+.pnpm-store/
+
+.npm-cache/
+.fake

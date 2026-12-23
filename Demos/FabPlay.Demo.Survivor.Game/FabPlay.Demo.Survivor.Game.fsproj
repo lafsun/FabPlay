@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="GameApp.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FabPlay.Demo.Survivor.Shared\FabPlay.Demo.Survivor.Shared.fsproj" />
+    <ProjectReference Include="..\..\FabPlay.Elmish.Game\FabPlay.Elmish.Game.fsproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="5.0.0" />
+    <PackageReference Include="Fable.Browser.Dom" Version="2.0.0" />
+    <PackageReference Include="Fable.Elmish" Version="5.0.2" />
+  </ItemGroup>
+
+</Project>

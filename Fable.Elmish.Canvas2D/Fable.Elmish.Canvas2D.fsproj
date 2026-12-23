@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>true</IsPackable>
+    <PackageId>Fable.Elmish.Canvas2D</PackageId>
+    <Description>Declarative Canvas 2D for Fable.Elmish: a platform-abstracted frame loop and input subscriptions, a setState rendering wrapper with a declarative Draw DSL and diff-based offscreen caching, button hit detection, plus image/sprite loading with a sprite-sheet animation toolkit. Suitable for games and interactive canvas applications.</Description>
+    <Version>0.6.0</Version>
+    <PackageTags>fable;fsharp;elmish;canvas;rendering;2d</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Platform.fs" />
+    <Compile Include="BrowserPlatform.fs" />
+    <Compile Include="Diagnostics.fs" />
+    <Compile Include="Canvas2D.fs" />
+    <Compile Include="Assets.fs" />
+    <Compile Include="Services.fs" />
+    <Compile Include="Sprite.fs" />
+  </ItemGroup>
+
+  <!-- Fable 编译时读取的是 fable/ 目录下的 F# 源码，而非 DLL，故必须随包一起发布 -->
+  <ItemGroup>
+    <Content Include="*.fsproj; *.fs" PackagePath="fable\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="5.0.0" />
+    <PackageReference Include="Fable.Browser.Dom" Version="2.0.0" />
+    <PackageReference Include="Fable.Elmish" Version="5.0.2" />
+  </ItemGroup>
+
+</Project>

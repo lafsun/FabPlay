@@ -1,0 +1,14 @@
+{
+  "name": "fabplay-survivor-webapp",
+  "version": "0.1.0",
+  "description": "FabPlay Survivor Web target — Fable + Elmish + Canvas2D",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "dotnet fable watch --run vite",
+    "build": "dotnet fable -c Release && vite build"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

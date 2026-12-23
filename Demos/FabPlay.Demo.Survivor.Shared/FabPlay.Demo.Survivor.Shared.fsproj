@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Fable 兼容:不生成反射数据,保持纯 F# 子集 -->
+    <OtherFlags>--nooptimizationdata</OtherFlags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Types.fs" />
+    <Compile Include="World.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\FabPlay.Core\FabPlay.Core.fsproj" />
+    <ProjectReference Include="..\..\FabPlay.Elmish.Game\FabPlay.Elmish.Game.fsproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- 无任何外部包依赖的纯 F# 核心库：通过 Fable 编译为 JavaScript 供 Web 游戏使用。 -->
+    <!-- Fable 兼容：不生成反射数据，保持纯 F# 子集 -->
+    <OtherFlags>--nooptimizationdata</OtherFlags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Math.fs" />
+    <Compile Include="Random.fs" />
+    <Compile Include="Timeline.fs" />
+    <Compile Include="Tween.fs" />
+        <Compile Include="Geometry.fs" />
+        <Compile Include="Noise.fs" />
+        <Compile Include="Scheduler.fs" />
+        <Compile Include="Coroutine.fs" />
+        <Compile Include="Fsm.fs" />
+        <Compile Include="Pathfinding.fs" />
+        <Compile Include="Steering.fs" />
+        <Compile Include="BehaviorTree.fs" />
+        <Compile Include="UtilityAI.fs" />
+        <Compile Include="InterpBuffer.fs" />
+        <Compile Include="Goap.fs" />
+        <Compile Include="Replay.fs" />
+        <Compile Include="FixedClock.fs" />
+  </ItemGroup>
+
+</Project>
